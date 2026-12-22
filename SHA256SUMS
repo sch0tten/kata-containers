@@ -1,4 +1,4 @@
-3693edcdefc00d873f96b60b942ec95eee33830dcf289238cddb904a92334fac  README.md
+71995b8ce3d480f8f10abe8aca6ca11aeefaa6bab7969bdf51c2fd698270210d  README.md
 87f66de8528c3e69d47a84a2221ceef9703d9d3b4fba7dab3e68be1ed13031f8  cells/2026-12-21-235724Z-T2-cpu-v4-1/conf-compute.txt
 e086babd03961f2a66c33d554b022df7c0469fd5b2231a72e5be4f560da8ef6f  cells/2026-12-21-235724Z-T2-cpu-v4-1/guest-cmdline.txt
 f9d2c1e6373ae088e25046dfd52c73c8065de8d04cc19a3dbca045582e8c9e98  cells/2026-12-21-235724Z-T2-cpu-v4-1/guest-cpu-flags.txt
@@ -125,7 +125,9 @@ e086babd03961f2a66c33d554b022df7c0469fd5b2231a72e5be4f560da8ef6f  cells/2026-12-
 497c56799601cec4b947348fd6c69ac16081877a2f276859fb06ccfbd54af3ab  cells/2026-12-22-023948Z-T2-cpu-v4-six-no-vpclmulqdq/summary.json
 96096b0cf4fe1f743c757ff53c08ce40a7ada54432f73f8a48084b742fed9ce6  cells/2026-12-22-023948Z-T2-cpu-v4-six-no-vpclmulqdq/workloads.txt
 9180ecc8605c5ca4f9378ffec1c70f8d22ff8510702527f9a61330e35ef39b74  cells/2026-12-22-023948Z-T2-cpu-v4-six-no-vpclmulqdq/xfer-r1.log
+a76d4a7c6173080d48cb063258e84027b2e40cbc35ba47eb0772abe1fff9c4aa  openssl/ossl-six-bits.log
 28c816a4a19c679d046ab85630389f53eb119e0ba49c080fe568f9c772733670  shim/as-configured.json
 4cc33b05901feb7e7a2df1d5d2a56013be02cc960bd0b8d8f03d107981909b97  shim/plus-avx512.json
 faedbd335750fd0cc2d4e69c3fd22ffb89be54bda970260d669eae9ea8c2a506  tools/cpumodel-table.py
+868a408dcbd39bba23b28fab2c4fef7fc4e171a0bc323835dbdd7423c98e3e54  tools/ossl-six-bits.sh
 3e2e6730526c3c4d733b5fc5f7f7f095bf453fe8daeb889970968e34ceac045d  tools/xfer.py

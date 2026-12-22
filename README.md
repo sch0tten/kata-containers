@@ -89,6 +89,54 @@ Pageable memory and the sizes 64 B, 4 KiB and 64 KiB are in the same `xfer-r1.lo
 | `2026-12-22-023530Z-T2-cpu-v4-six-no-vaes` | `EPYC-v4,pmu=off` + the six without `vaes` | 23/1/2 | 84 | [copies](cells/2026-12-22-023530Z-T2-cpu-v4-six-no-vaes/xfer-r1.log) [cpu](cells/2026-12-22-023530Z-T2-cpu-v4-six-no-vaes/guest-cpu.txt) [flags](cells/2026-12-22-023530Z-T2-cpu-v4-six-no-vaes/guest-cpu-flags.txt) [GPU mode](cells/2026-12-22-023530Z-T2-cpu-v4-six-no-vaes/conf-compute.txt) [kernel command line](cells/2026-12-22-023530Z-T2-cpu-v4-six-no-vaes/guest-cmdline.txt) [summary](cells/2026-12-22-023530Z-T2-cpu-v4-six-no-vaes/summary.json) |
 | `2026-12-22-023948Z-T2-cpu-v4-six-no-vpclmulqdq` | `EPYC-v4,pmu=off` + the six without `vpclmulqdq` | 23/1/2 | 84 | [copies](cells/2026-12-22-023948Z-T2-cpu-v4-six-no-vpclmulqdq/xfer-r1.log) [cpu](cells/2026-12-22-023948Z-T2-cpu-v4-six-no-vpclmulqdq/guest-cpu.txt) [flags](cells/2026-12-22-023948Z-T2-cpu-v4-six-no-vpclmulqdq/guest-cpu-flags.txt) [GPU mode](cells/2026-12-22-023948Z-T2-cpu-v4-six-no-vpclmulqdq/conf-compute.txt) [kernel command line](cells/2026-12-22-023948Z-T2-cpu-v4-six-no-vpclmulqdq/guest-cmdline.txt) [summary](cells/2026-12-22-023948Z-T2-cpu-v4-six-no-vpclmulqdq/summary.json) |
 
+## Why these six: OpenSSL's own check
+
+The six flags are not a tuned list. They are the six CPUID bits OpenSSL 3.5.5 (the version in the guests) tests before it uses its AVX-512 AES-GCM code.
+
+**1. The choice** ([`cipher_aes_gcm_hw_aesni.inc`, lines 36 to 46](https://github.com/openssl/openssl/blob/openssl-3.5.5/providers/implementations/ciphers/cipher_aes_gcm_hw_aesni.inc#L36-L46)): the wide code if the check passes, AES-NI otherwise.
+
+```c
+const PROV_GCM_HW *ossl_prov_aes_hw_gcm(size_t keybits)
+{
+#ifdef VAES_GCM_ENABLED
+    if (ossl_vaes_vpclmulqdq_capable())
+        return &vaes_gcm;
+    else
+#endif
+    if (AESNI_CAPABLE)
+        return &aesni_gcm;
+```
+
+**2. The check** ([`aes-gcm-avx512.pl`, lines 87 to 96](https://github.com/openssl/openssl/blob/openssl-3.5.5/crypto/modes/asm/aes-gcm-avx512.pl#L87-L96)): six bits, all required (`and`, then `cmp` against the same mask).
+
+```perl
+ossl_vaes_vpclmulqdq_capable:
+    mov OPENSSL_ia32cap_P+8(%rip), %rcx
+    # avx512vpclmulqdq + avx512vaes + avx512vl + avx512bw + avx512dq + avx512f
+    mov \$`1<<42|1<<41|1<<31|1<<30|1<<17|1<<16`,%rdx
+    xor %eax,%eax
+    and %rdx,%rcx
+    cmp %rdx,%rcx
+    cmove %rcx,%rax
+    ret
+```
+
+**3. The bits, by OpenSSL's own list** ([`OPENSSL_ia32cap.pod`, lines 94 to 112](https://github.com/openssl/openssl/blob/openssl-3.5.5/doc/man3/OPENSSL_ia32cap.pod#L94-L112)), measured two ways: OpenSSL alone on the host with one bit hidden from it, and the GPU copies in a guest started without that flag.
+
+| Bit | QEMU flag | OpenSSL alone, bit hidden: AES-256-GCM, GB/s | Guest without the flag: host to GPU and GPU to host, GB/s |
+|---|---|---|---|
+| 16 | `avx512f` | 3.35 | [3.45](cells/2026-12-22-011000Z-T2-cpu-v4-six-no-f/xfer-r1.log) and [3.53](cells/2026-12-22-011000Z-T2-cpu-v4-six-no-f/xfer-r1.log) |
+| 17 | `avx512dq` | 3.35 | [3.45](cells/2026-12-22-010455Z-T2-cpu-v4-six-no-dq/xfer-r1.log) and [3.53](cells/2026-12-22-010455Z-T2-cpu-v4-six-no-dq/xfer-r1.log) |
+| 30 | `avx512bw` | 3.35 | [3.46](cells/2026-12-22-010637Z-T2-cpu-v4-six-no-bw/xfer-r1.log) and [3.53](cells/2026-12-22-010637Z-T2-cpu-v4-six-no-bw/xfer-r1.log) |
+| 31 | `avx512vl` | 3.32 | [3.52](cells/2026-12-22-010817Z-T2-cpu-v4-six-no-vl/xfer-r1.log) and [3.54](cells/2026-12-22-010817Z-T2-cpu-v4-six-no-vl/xfer-r1.log) |
+| 41 | `vaes` | 3.35 | [3.42](cells/2026-12-22-023530Z-T2-cpu-v4-six-no-vaes/xfer-r1.log) and [3.52](cells/2026-12-22-023530Z-T2-cpu-v4-six-no-vaes/xfer-r1.log) |
+| 42 | `vpclmulqdq` | 3.34 | [3.51](cells/2026-12-22-023948Z-T2-cpu-v4-six-no-vpclmulqdq/xfer-r1.log) and [3.51](cells/2026-12-22-023948Z-T2-cpu-v4-six-no-vpclmulqdq/xfer-r1.log) |
+| **all six present** | | **7.07 / 7.04** | [6.99](cells/2026-12-22-005809Z-T2-cpu-v4-six-1/xfer-r1.log) / [7.14](cells/2026-12-22-010132Z-T2-cpu-v4-six-2/xfer-r1.log) and [7.93](cells/2026-12-22-005809Z-T2-cpu-v4-six-1/xfer-r1.log) / [7.96](cells/2026-12-22-010132Z-T2-cpu-v4-six-2/xfer-r1.log) |
+
+The OpenSSL column needs no VM and no GPU: `openssl speed -evp aes-256-gcm` on one core of the host (OpenSSL 3.5.5, 8192-byte blocks, 3 s a row), with the bit hidden by OpenSSL's own `OPENSSL_ia32cap` mask, which changes what that one process sees and nothing else. Raw output: [`openssl/ossl-six-bits.log`](openssl/ossl-six-bits.log). To repeat it on any x86 machine with AVX-512, in half a minute: `bash tools/ossl-six-bits.sh <core>`.
+
+The code behind the check is Intel's, in OpenSSL since December 2021 (the file's header). The driver is closed, so that it calls this code is inferred from the speed following these six bits and no others.
+
 ## Under the Kata shim
 
 The same check with Kata itself starting the guest: Kata 4.2.0, the Go runtime shim, a pod on an SNP runtime class with the GPU in confidential mode, QEMU's `EPYC-v4`. One pod of each kind, ten copies of 256 MiB each way:
