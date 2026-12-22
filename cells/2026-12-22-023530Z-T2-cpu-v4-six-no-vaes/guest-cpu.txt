@@ -1,0 +1,13 @@
+guest_cpu_asked=EPYC-v4,pmu=off,vpclmulqdq=on,avx512f=on,avx512dq=on,avx512bw=on,avx512vl=on
+vendor_id : AuthenticAMD
+cpu family : 23
+model : 1
+stepping : 2
+model name : AMD EPYC-v4 Processor
+flags_count=84
+flags_sha256=e3b3ac3cbfad3aa4ae9d50e8581ba252fe172a19dafe9c2e653a3b20f5c7fc2f
+avx512=avx512bw avx512dq avx512f avx512vl 
+vaes_vpclmulqdq=vpclmulqdq 
+kernel_gcm_aes=generic-gcm-aesni-avx:500 generic-gcm-aesni:400 
+openssl=OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)
+openssl_cpuinfo=CPUINFO: OPENSSL_ia32cap=0xfef83203078bffff:0x00000400e09f01a9:0x0000000000000000:0x0000000000000000:0x0000000000000000

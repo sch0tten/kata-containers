@@ -1,0 +1,13 @@
+guest_cpu_asked=EPYC-Milan-v2,pmu=off,avx512f=on,avx512dq=on,avx512bw=on,avx512vl=on
+vendor_id : AuthenticAMD
+cpu family : 25
+model : 1
+stepping : 1
+model name : AMD EPYC-Milan-v2 Processor
+flags_count=99
+flags_sha256=7efb3e56b2790649eb10fb50329b61f2aa588da16c0c95c93a2b1bad75eef8a7
+avx512=avx512bw avx512dq avx512f avx512vl 
+vaes_vpclmulqdq=vaes vpclmulqdq 
+kernel_gcm_aes=generic-gcm-vaes-avx512:800 generic-gcm-vaes-avx2:600 generic-gcm-aesni-avx:500 generic-gcm-aesni:400 
+openssl=OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)
+openssl_cpuinfo=CPUINFO: OPENSSL_ia32cap=0xfefa3203078bffff:0x0040061ce19f07a9:0x0000000000000010:0x0000000000000000:0x0000000000000000

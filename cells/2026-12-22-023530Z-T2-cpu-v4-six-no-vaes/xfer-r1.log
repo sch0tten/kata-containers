@@ -1,0 +1,108 @@
+KNOBS CUDA_DEVICE_MAX_CONNECTIONS=unset CUDA_DEVICE_MAX_COPY_CONNECTIONS=unset CUDA_SCALE_LAUNCH_QUEUES=unset CUDA_PREFER_SPINLOCKS_ON_HOST=unset
+DEVICES=1 DEVICE=NVIDIA RTX PRO 6000 Blackwell Server Edition CPUS=0-7 NCPU=8 CTX_FLAGS=0x8
+CALL_FLOOR_US=0.214
+EXACT size=64 pageable=OK pinned=OK
+XFER mode=sync size=64 kind=pinned dir=h2d threads=1 iters=7266 wall_s=0.151395 gbps=0.0031 us_per_call=20.836 user_s=0.151939 sys_s=0.0 cpu_s_per_gb=326.73367 cores_busy=1.004 callers_cpu_s=0.151402 others_cpu_s=0.000537
+XFER mode=sync size=64 kind=pinned dir=d2h threads=1 iters=10017 wall_s=0.174072 gbps=0.0037 us_per_call=17.378 user_s=0.174705 sys_s=0.0 cpu_s_per_gb=272.51329 cores_busy=1.004 callers_cpu_s=0.174078 others_cpu_s=0.000627
+XFER mode=sync size=64 kind=pageable dir=h2d threads=1 iters=9134 wall_s=0.128334 gbps=0.0046 us_per_call=14.05 user_s=0.128845 sys_s=0.0 cpu_s_per_gb=220.40761 cores_busy=1.004 callers_cpu_s=0.128339 others_cpu_s=0.000506
+XFER mode=sync size=64 kind=pageable dir=d2h threads=1 iters=10928 wall_s=0.188426 gbps=0.0037 us_per_call=17.242 user_s=0.188836 sys_s=0.0 cpu_s_per_gb=270.00023 cores_busy=1.002 callers_cpu_s=0.188322 others_cpu_s=0.000514
+EXACT size=4096 pageable=OK pinned=OK
+XFER mode=sync size=4096 kind=pinned dir=h2d threads=1 iters=10474 wall_s=0.232112 gbps=0.1848 us_per_call=22.161 user_s=0.232749 sys_s=0.0 cpu_s_per_gb=5.42519 cores_busy=1.003 callers_cpu_s=0.232101 others_cpu_s=0.000648
+XFER mode=sync size=4096 kind=pinned dir=d2h threads=1 iters=10673 wall_s=0.210387 gbps=0.2078 us_per_call=19.712 user_s=0.211175 sys_s=0.0 cpu_s_per_gb=4.83054 cores_busy=1.004 callers_cpu_s=0.210377 others_cpu_s=0.000798
+XFER mode=sync size=4096 kind=pageable dir=h2d threads=1 iters=15790 wall_s=0.259435 gbps=0.2493 us_per_call=16.43 user_s=0.260412 sys_s=0.0 cpu_s_per_gb=4.02642 cores_busy=1.004 callers_cpu_s=0.259421 others_cpu_s=0.000991
+XFER mode=sync size=4096 kind=pageable dir=d2h threads=1 iters=6993 wall_s=0.129688 gbps=0.2209 us_per_call=18.545 user_s=0.130343 sys_s=0.0 cpu_s_per_gb=4.55055 cores_busy=1.005 callers_cpu_s=0.129679 others_cpu_s=0.000664
+EXACT size=65536 pageable=OK pinned=OK
+XFER mode=sync size=65536 kind=pinned dir=h2d threads=1 iters=12993 wall_s=0.539615 gbps=1.578 us_per_call=41.531 user_s=0.540893 sys_s=0.0 cpu_s_per_gb=0.63522 cores_busy=1.002 callers_cpu_s=0.539444 others_cpu_s=0.001449
+XFER mode=sync size=65536 kind=pinned dir=h2d threads=2 iters=3527 wall_s=0.327331 gbps=1.4123 us_per_call=92.807 user_s=0.341441 sys_s=0.0 cpu_s_per_gb=0.73858 cores_busy=1.043 callers_cpu_s=0.34046 others_cpu_s=0.000981
+XFER mode=sync size=65536 kind=pinned dir=h2d threads=4 iters=2068 wall_s=0.3979 gbps=1.3624 us_per_call=192.408 user_s=0.370161 sys_s=0.056601 cpu_s_per_gb=0.78722 cores_busy=1.073 callers_cpu_s=0.425514 others_cpu_s=0.001248
+XFER mode=sync size=65536 kind=pinned dir=h2d threads=8 iters=1194 wall_s=0.459245 gbps=1.3631 us_per_call=384.627 user_s=0.428172 sys_s=0.064019 cpu_s_per_gb=0.78625 cores_busy=1.072 callers_cpu_s=0.490346 others_cpu_s=0.001845
+XFER mode=sync size=65536 kind=pinned dir=d2h threads=1 iters=11436 wall_s=0.435052 gbps=1.7227 us_per_call=38.042 user_s=0.436036 sys_s=0.0 cpu_s_per_gb=0.58179 cores_busy=1.002 callers_cpu_s=0.434985 others_cpu_s=0.001051
+XFER mode=sync size=65536 kind=pinned dir=d2h threads=2 iters=5889 wall_s=0.513026 gbps=1.5046 us_per_call=87.116 user_s=0.464 sys_s=0.071764 cpu_s_per_gb=0.6941 cores_busy=1.044 callers_cpu_s=0.5343 others_cpu_s=0.001464
+XFER mode=sync size=65536 kind=pinned dir=d2h threads=4 iters=2437 wall_s=0.434369 gbps=1.4707 us_per_call=178.239 user_s=0.404071 sys_s=0.059311 cpu_s_per_gb=0.72534 cores_busy=1.067 callers_cpu_s=0.462267 others_cpu_s=0.001115
+XFER mode=sync size=65536 kind=pinned dir=d2h threads=8 iters=1153 wall_s=0.419371 gbps=1.4415 us_per_call=363.721 user_s=0.362751 sys_s=0.089326 cpu_s_per_gb=0.74785 cores_busy=1.078 callers_cpu_s=0.450494 others_cpu_s=0.001583
+XFER mode=sync size=65536 kind=pageable dir=h2d threads=1 iters=8514 wall_s=0.353034 gbps=1.5805 us_per_call=41.465 user_s=0.354013 sys_s=0.0 cpu_s_per_gb=0.63446 cores_busy=1.003 callers_cpu_s=0.353041 others_cpu_s=0.000972
+XFER mode=sync size=65536 kind=pageable dir=h2d threads=2 iters=5705 wall_s=0.470606 gbps=1.5889 us_per_call=82.49 user_s=0.457127 sys_s=0.040092 cpu_s_per_gb=0.66494 cores_busy=1.057 callers_cpu_s=0.495976 others_cpu_s=0.001243
+XFER mode=sync size=65536 kind=pageable dir=h2d threads=4 iters=2436 wall_s=0.408103 gbps=1.5648 us_per_call=167.53 user_s=0.365097 sys_s=0.074028 cpu_s_per_gb=0.68766 cores_busy=1.076 callers_cpu_s=0.43766 others_cpu_s=0.001465
+XFER mode=sync size=65536 kind=pageable dir=h2d threads=8 iters=1339 wall_s=0.446369 gbps=1.5727 us_per_call=333.36 user_s=0.406103 sys_s=0.082065 cpu_s_per_gb=0.69537 cores_busy=1.094 callers_cpu_s=0.486626 others_cpu_s=0.001542
+XFER mode=sync size=65536 kind=pageable dir=d2h threads=1 iters=11659 wall_s=0.44899 gbps=1.7018 us_per_call=38.51 user_s=0.450288 sys_s=0.0 cpu_s_per_gb=0.58932 cores_busy=1.003 callers_cpu_s=0.448977 others_cpu_s=0.001311
+XFER mode=sync size=65536 kind=pageable dir=d2h threads=2 iters=5375 wall_s=0.4722 gbps=1.492 us_per_call=87.851 user_s=0.442065 sys_s=0.053527 cpu_s_per_gb=0.70345 cores_busy=1.05 callers_cpu_s=0.494387 others_cpu_s=0.001205
+XFER mode=sync size=65536 kind=pageable dir=d2h threads=4 iters=3015 wall_s=0.550882 gbps=1.4347 us_per_call=182.714 user_s=0.491776 sys_s=0.100674 cpu_s_per_gb=0.74959 cores_busy=1.075 callers_cpu_s=0.590827 others_cpu_s=0.001623
+XFER mode=sync size=65536 kind=pageable dir=d2h threads=8 iters=1341 wall_s=0.489579 gbps=1.4361 us_per_call=365.085 user_s=0.434235 sys_s=0.09539 cpu_s_per_gb=0.7533 cores_busy=1.082 callers_cpu_s=0.527606 others_cpu_s=0.002019
+EXACT size=1048576 pageable=OK pinned=OK
+XFER mode=sync size=1048576 kind=pinned dir=h2d threads=1 iters=1487 wall_s=0.51601 gbps=3.0217 us_per_call=347.014 user_s=0.517318 sys_s=0.0 cpu_s_per_gb=0.33178 cores_busy=1.003 callers_cpu_s=0.516002 others_cpu_s=0.001316
+XFER mode=sync size=1048576 kind=pinned dir=h2d threads=2 iters=604 wall_s=0.426374 gbps=2.9708 us_per_call=705.917 user_s=0.425545 sys_s=0.00484 cpu_s_per_gb=0.33977 cores_busy=1.009 callers_cpu_s=0.429342 others_cpu_s=0.001043
+XFER mode=sync size=1048576 kind=pinned dir=h2d threads=4 iters=335 wall_s=0.479896 gbps=2.9279 us_per_call=1432.527 user_s=0.479676 sys_s=0.010433 cpu_s_per_gb=0.34881 cores_busy=1.021 callers_cpu_s=0.488584 others_cpu_s=0.001525
+XFER mode=sync size=1048576 kind=pinned dir=h2d threads=8 iters=218 wall_s=0.62721 gbps=2.9156 us_per_call=2877.109 user_s=0.61555 sys_s=0.026207 cpu_s_per_gb=0.35093 cores_busy=1.023 callers_cpu_s=0.639577 others_cpu_s=0.00218
+XFER mode=sync size=1048576 kind=pinned dir=d2h threads=1 iters=2383 wall_s=0.776676 gbps=3.2172 us_per_call=325.924 user_s=0.77847 sys_s=0.0 cpu_s_per_gb=0.31154 cores_busy=1.002 callers_cpu_s=0.776631 others_cpu_s=0.001839
+XFER mode=sync size=1048576 kind=pinned dir=d2h threads=2 iters=795 wall_s=0.52503 gbps=3.1755 us_per_call=660.415 user_s=0.529714 sys_s=0.0 cpu_s_per_gb=0.31772 cores_busy=1.009 callers_cpu_s=0.528573 others_cpu_s=0.001141
+XFER mode=sync size=1048576 kind=pinned dir=d2h threads=4 iters=520 wall_s=0.69127 gbps=3.1551 us_per_call=1329.366 user_s=0.701696 sys_s=0.002085 cpu_s_per_gb=0.32268 cores_busy=1.018 callers_cpu_s=0.701916 others_cpu_s=0.001865
+XFER mode=sync size=1048576 kind=pinned dir=d2h threads=8 iters=266 wall_s=0.713028 gbps=3.1294 us_per_call=2680.558 user_s=0.726357 sys_s=0.004711 cpu_s_per_gb=0.32763 cores_busy=1.025 callers_cpu_s=0.728851 others_cpu_s=0.002217
+XFER mode=sync size=1048576 kind=pageable dir=h2d threads=1 iters=2468 wall_s=0.844827 gbps=3.0632 us_per_call=342.313 user_s=0.846548 sys_s=0.0 cpu_s_per_gb=0.32712 cores_busy=1.002 callers_cpu_s=0.84478 others_cpu_s=0.001768
+XFER mode=sync size=1048576 kind=pageable dir=h2d threads=2 iters=1324 wall_s=0.918414 gbps=3.0233 us_per_call=693.666 user_s=0.884212 sys_s=0.056057 cpu_s_per_gb=0.33864 cores_busy=1.024 callers_cpu_s=0.938337 others_cpu_s=0.001932
+XFER mode=sync size=1048576 kind=pageable dir=h2d threads=4 iters=451 wall_s=0.620465 gbps=3.0487 us_per_call=1375.755 user_s=0.598524 sys_s=0.037544 cpu_s_per_gb=0.33625 cores_busy=1.025 callers_cpu_s=0.634469 others_cpu_s=0.001599
+XFER mode=sync size=1048576 kind=pageable dir=h2d threads=8 iters=231 wall_s=0.639221 gbps=3.0315 us_per_call=2767.19 user_s=0.624552 sys_s=0.038341 cpu_s_per_gb=0.34209 cores_busy=1.037 callers_cpu_s=0.660986 others_cpu_s=0.001907
+XFER mode=sync size=1048576 kind=pageable dir=d2h threads=1 iters=2441 wall_s=0.796836 gbps=3.2122 us_per_call=326.438 user_s=0.798526 sys_s=0.0 cpu_s_per_gb=0.31198 cores_busy=1.002 callers_cpu_s=0.796796 others_cpu_s=0.00173
+XFER mode=sync size=1048576 kind=pageable dir=d2h threads=2 iters=1340 wall_s=0.896344 gbps=3.1352 us_per_call=668.914 user_s=0.906116 sys_s=0.003455 cpu_s_per_gb=0.32367 cores_busy=1.015 callers_cpu_s=0.90783 others_cpu_s=0.001741
+XFER mode=sync size=1048576 kind=pageable dir=d2h threads=4 iters=535 wall_s=0.712679 gbps=3.1486 us_per_call=1332.11 user_s=0.720528 sys_s=0.006335 cpu_s_per_gb=0.32392 cores_busy=1.02 callers_cpu_s=0.725071 others_cpu_s=0.001792
+XFER mode=sync size=1048576 kind=pageable dir=d2h threads=8 iters=316 wall_s=0.846554 gbps=3.1313 us_per_call=2678.968 user_s=0.861971 sys_s=0.007245 cpu_s_per_gb=0.32791 cores_busy=1.027 callers_cpu_s=0.866335 others_cpu_s=0.002881
+EXACT size=16777216 pageable=OK pinned=OK
+XFER mode=sync size=16777216 kind=pinned dir=h2d threads=1 iters=185 wall_s=0.892424 gbps=3.4779 us_per_call=4823.914 user_s=0.894312 sys_s=0.0 cpu_s_per_gb=0.28814 cores_busy=1.002 callers_cpu_s=0.892413 others_cpu_s=0.001899
+XFER mode=sync size=16777216 kind=pinned dir=h2d threads=2 iters=99 wall_s=0.956034 gbps=3.4747 us_per_call=9656.907 user_s=0.958793 sys_s=0.001585 cpu_s_per_gb=0.28911 cores_busy=1.005 callers_cpu_s=0.958239 others_cpu_s=0.002139
+XFER mode=sync size=16777216 kind=pinned dir=h2d threads=4 iters=50 wall_s=0.977765 gbps=3.4317 us_per_call=19555.306 user_s=0.980079 sys_s=0.003776 cpu_s_per_gb=0.29321 cores_busy=1.006 callers_cpu_s=0.981625 others_cpu_s=0.00223
+XFER mode=sync size=16777216 kind=pinned dir=h2d threads=8 iters=24 wall_s=0.937941 gbps=3.4344 us_per_call=39080.869 user_s=0.941584 sys_s=0.004022 cpu_s_per_gb=0.29355 cores_busy=1.008 callers_cpu_s=0.942639 others_cpu_s=0.002967
+XFER mode=sync size=16777216 kind=pinned dir=d2h threads=1 iters=205 wall_s=0.979234 gbps=3.5123 us_per_call=4776.753 user_s=0.981372 sys_s=0.0 cpu_s_per_gb=0.28534 cores_busy=1.002 callers_cpu_s=0.979224 others_cpu_s=0.002148
+XFER mode=sync size=16777216 kind=pinned dir=d2h threads=2 iters=103 wall_s=0.983909 gbps=3.5126 us_per_call=9552.511 user_s=0.988803 sys_s=0.0 cpu_s_per_gb=0.2861 cores_busy=1.005 callers_cpu_s=0.986516 others_cpu_s=0.002287
+XFER mode=sync size=16777216 kind=pinned dir=d2h threads=4 iters=51 wall_s=0.97677 gbps=3.5039 us_per_call=19152.349 user_s=0.979372 sys_s=0.004286 cpu_s_per_gb=0.2874 cores_busy=1.007 callers_cpu_s=0.980932 others_cpu_s=0.002726
+XFER mode=sync size=16777216 kind=pinned dir=d2h threads=8 iters=25 wall_s=0.959059 gbps=3.4987 us_per_call=38362.35 user_s=0.959669 sys_s=0.007276 cpu_s_per_gb=0.28817 cores_busy=1.008 callers_cpu_s=0.964141 others_cpu_s=0.002804
+XFER mode=sync size=16777216 kind=pageable dir=h2d threads=1 iters=201 wall_s=0.98378 gbps=3.4278 us_per_call=4894.427 user_s=0.985096 sys_s=0.000917 cpu_s_per_gb=0.29239 cores_busy=1.002 callers_cpu_s=0.983752 others_cpu_s=0.002261
+XFER mode=sync size=16777216 kind=pageable dir=h2d threads=2 iters=101 wall_s=0.982113 gbps=3.4507 us_per_call=9723.892 user_s=0.980135 sys_s=0.006303 cpu_s_per_gb=0.29107 cores_busy=1.004 callers_cpu_s=0.984103 others_cpu_s=0.002335
+XFER mode=sync size=16777216 kind=pageable dir=h2d threads=4 iters=47 wall_s=0.911479 gbps=3.4604 us_per_call=19393.169 user_s=0.915222 sys_s=0.002449 cpu_s_per_gb=0.29094 cores_busy=1.007 callers_cpu_s=0.915362 others_cpu_s=0.002309
+XFER mode=sync size=16777216 kind=pageable dir=h2d threads=8 iters=24 wall_s=0.936989 gbps=3.4378 us_per_call=39041.206 user_s=0.937246 sys_s=0.007378 cpu_s_per_gb=0.29325 cores_busy=1.008 callers_cpu_s=0.941775 others_cpu_s=0.002849
+XFER mode=sync size=16777216 kind=pageable dir=d2h threads=1 iters=205 wall_s=0.98181 gbps=3.5031 us_per_call=4789.316 user_s=0.983677 sys_s=0.000237 cpu_s_per_gb=0.28608 cores_busy=1.002 callers_cpu_s=0.981785 others_cpu_s=0.002129
+XFER mode=sync size=16777216 kind=pageable dir=d2h threads=2 iters=87 wall_s=0.837699 gbps=3.4848 us_per_call=9628.724 user_s=0.841055 sys_s=0.000424 cpu_s_per_gb=0.28825 cores_busy=1.005 callers_cpu_s=0.839754 others_cpu_s=0.001725
+XFER mode=sync size=16777216 kind=pageable dir=d2h threads=4 iters=48 wall_s=0.922065 gbps=3.4935 us_per_call=19209.684 user_s=0.928052 sys_s=0.000604 cpu_s_per_gb=0.28829 cores_busy=1.007 callers_cpu_s=0.926272 others_cpu_s=0.002384
+XFER mode=sync size=16777216 kind=pageable dir=d2h threads=8 iters=25 wall_s=0.961821 gbps=3.4886 us_per_call=38472.841 user_s=0.967446 sys_s=0.002566 cpu_s_per_gb=0.28909 cores_busy=1.009 callers_cpu_s=0.966969 others_cpu_s=0.003043
+EXACT size=268435456 pageable=OK pinned=OK
+XFER mode=sync size=268435456 kind=pinned dir=h2d threads=1 iters=12 wall_s=0.940996 gbps=3.4232 us_per_call=78416.367 user_s=0.942969 sys_s=0.0 cpu_s_per_gb=0.29274 cores_busy=1.002 callers_cpu_s=0.940899 others_cpu_s=0.00207
+XFER mode=sync size=268435456 kind=pinned dir=h2d threads=2 iters=6 wall_s=0.924048 gbps=3.486 us_per_call=154007.954 user_s=0.926468 sys_s=0.0 cpu_s_per_gb=0.28761 cores_busy=1.003 callers_cpu_s=0.924285 others_cpu_s=0.002183
+XFER mode=sync size=268435456 kind=pinned dir=h2d threads=4 iters=3 wall_s=0.923789 gbps=3.487 us_per_call=307929.621 user_s=0.926638 sys_s=0.0 cpu_s_per_gb=0.28767 cores_busy=1.003 callers_cpu_s=0.923949 others_cpu_s=0.002689
+XFER mode=sync size=268435456 kind=pinned dir=h2d threads=8 iters=3 wall_s=1.852318 gbps=3.478 us_per_call=617439.28 user_s=1.85755 sys_s=0.0 cpu_s_per_gb=0.28833 cores_busy=1.003 callers_cpu_s=1.852887 others_cpu_s=0.004663
+XFER mode=sync size=268435456 kind=pinned dir=d2h threads=1 iters=13 wall_s=0.991699 gbps=3.5189 us_per_call=76284.552 user_s=0.993776 sys_s=0.0 cpu_s_per_gb=0.28478 cores_busy=1.002 callers_cpu_s=0.991595 others_cpu_s=0.002181
+XFER mode=sync size=268435456 kind=pinned dir=d2h threads=2 iters=6 wall_s=0.915725 gbps=3.5177 us_per_call=152620.848 user_s=0.91806 sys_s=0.0 cpu_s_per_gb=0.285 cores_busy=1.003 callers_cpu_s=0.916058 others_cpu_s=0.002002
+XFER mode=sync size=268435456 kind=pinned dir=d2h threads=4 iters=3 wall_s=0.915171 gbps=3.5198 us_per_call=305056.925 user_s=0.917559 sys_s=0.0 cpu_s_per_gb=0.28485 cores_busy=1.003 callers_cpu_s=0.915503 others_cpu_s=0.002056
+XFER mode=sync size=268435456 kind=pinned dir=d2h threads=8 iters=3 wall_s=1.828876 gbps=3.5226 us_per_call=609625.481 user_s=1.834388 sys_s=0.000509 cpu_s_per_gb=0.28481 cores_busy=1.003 callers_cpu_s=1.829484 others_cpu_s=0.005413
+XFER mode=sync size=268435456 kind=pageable dir=h2d threads=1 iters=13 wall_s=0.995449 gbps=3.5056 us_per_call=76573.038 user_s=0.997563 sys_s=0.0 cpu_s_per_gb=0.28586 cores_busy=1.002 callers_cpu_s=0.995374 others_cpu_s=0.002189
+XFER mode=sync size=268435456 kind=pageable dir=h2d threads=2 iters=6 wall_s=0.9265 gbps=3.4768 us_per_call=154416.599 user_s=0.929288 sys_s=0.0 cpu_s_per_gb=0.28849 cores_busy=1.003 callers_cpu_s=0.926753 others_cpu_s=0.002535
+XFER mode=sync size=268435456 kind=pageable dir=h2d threads=4 iters=3 wall_s=0.923851 gbps=3.4867 us_per_call=307950.421 user_s=0.926577 sys_s=0.0 cpu_s_per_gb=0.28765 cores_busy=1.003 callers_cpu_s=0.92407 others_cpu_s=0.002507
+XFER mode=sync size=268435456 kind=pageable dir=h2d threads=8 iters=3 wall_s=1.850249 gbps=3.4819 us_per_call=616749.603 user_s=1.856235 sys_s=0.0 cpu_s_per_gb=0.28813 cores_busy=1.003 callers_cpu_s=1.850804 others_cpu_s=0.005431
+XFER mode=sync size=268435456 kind=pageable dir=d2h threads=1 iters=13 wall_s=0.990741 gbps=3.5223 us_per_call=76210.856 user_s=0.992861 sys_s=0.0 cpu_s_per_gb=0.28452 cores_busy=1.002 callers_cpu_s=0.990668 others_cpu_s=0.002193
+XFER mode=sync size=268435456 kind=pageable dir=d2h threads=2 iters=6 wall_s=0.9141 gbps=3.5239 us_per_call=152350.067 user_s=0.91681 sys_s=0.0 cpu_s_per_gb=0.28462 cores_busy=1.003 callers_cpu_s=0.91437 others_cpu_s=0.00244
+XFER mode=sync size=268435456 kind=pageable dir=d2h threads=4 iters=3 wall_s=0.912989 gbps=3.5282 us_per_call=304329.672 user_s=0.91583 sys_s=0.0 cpu_s_per_gb=0.28431 cores_busy=1.003 callers_cpu_s=0.913277 others_cpu_s=0.002553
+XFER mode=sync size=268435456 kind=pageable dir=d2h threads=8 iters=3 wall_s=1.825828 gbps=3.5285 us_per_call=608609.44 user_s=1.830608 sys_s=0.000992 cpu_s_per_gb=0.2843 cores_busy=1.003 callers_cpu_s=1.826467 others_cpu_s=0.005133
+EXACT size=1073741824 pageable=OK pinned=OK
+XFER mode=sync size=1073741824 kind=pinned dir=h2d threads=1 iters=3 wall_s=0.932067 gbps=3.456 us_per_call=310689.043 user_s=0.934496 sys_s=0.0 cpu_s_per_gb=0.29011 cores_busy=1.003 callers_cpu_s=0.932053 others_cpu_s=0.002443
+XFER mode=sync size=1073741824 kind=pinned dir=h2d threads=2 iters=3 wall_s=1.828499 gbps=3.5234 us_per_call=609499.67 user_s=1.832938 sys_s=0.0 cpu_s_per_gb=0.28451 cores_busy=1.002 callers_cpu_s=1.828528 others_cpu_s=0.00441
+XFER mode=sync size=1073741824 kind=pinned dir=h2d threads=4 iters=3 wall_s=3.678027 gbps=3.5032 us_per_call=1226008.833 user_s=3.686015 sys_s=0.0 cpu_s_per_gb=0.28607 cores_busy=1.002 callers_cpu_s=3.67803 others_cpu_s=0.007985
+XFER mode=sync size=1073741824 kind=pinned dir=h2d threads=8 iters=3 wall_s=7.373156 gbps=3.4951 us_per_call=2457718.808 user_s=7.389427 sys_s=0.0 cpu_s_per_gb=0.28675 cores_busy=1.002 callers_cpu_s=7.373403 others_cpu_s=0.016024
+XFER mode=sync size=1073741824 kind=pinned dir=d2h threads=1 iters=3 wall_s=0.911001 gbps=3.5359 us_per_call=303667.021 user_s=0.913226 sys_s=0.0 cpu_s_per_gb=0.2835 cores_busy=1.002 callers_cpu_s=0.910844 others_cpu_s=0.002382
+XFER mode=sync size=1073741824 kind=pinned dir=d2h threads=2 iters=3 wall_s=1.822528 gbps=3.5349 us_per_call=607509.452 user_s=1.826486 sys_s=0.0 cpu_s_per_gb=0.28351 cores_busy=1.002 callers_cpu_s=1.822445 others_cpu_s=0.004041
+XFER mode=sync size=1073741824 kind=pinned dir=d2h threads=4 iters=3 wall_s=3.647985 gbps=3.5321 us_per_call=1215994.975 user_s=3.656788 sys_s=0.0 cpu_s_per_gb=0.2838 cores_busy=1.002 callers_cpu_s=3.648053 others_cpu_s=0.008735
+XFER mode=sync size=1073741824 kind=pinned dir=d2h threads=8 iters=3 wall_s=7.295963 gbps=3.5321 us_per_call=2431987.753 user_s=7.312107 sys_s=0.0 cpu_s_per_gb=0.28375 cores_busy=1.002 callers_cpu_s=7.296074 others_cpu_s=0.016033
+XFER mode=sync size=1073741824 kind=pageable dir=h2d threads=1 iters=3 wall_s=0.929248 gbps=3.4665 us_per_call=309749.439 user_s=0.931445 sys_s=0.0 cpu_s_per_gb=0.28916 cores_busy=1.002 callers_cpu_s=0.929134 others_cpu_s=0.002311
+XFER mode=sync size=1073741824 kind=pageable dir=h2d threads=2 iters=3 wall_s=1.847806 gbps=3.4865 us_per_call=615935.329 user_s=1.851576 sys_s=0.0 cpu_s_per_gb=0.2874 cores_busy=1.002 callers_cpu_s=1.84777 others_cpu_s=0.003806
+XFER mode=sync size=1073741824 kind=pageable dir=h2d threads=4 iters=3 wall_s=3.693848 gbps=3.4882 us_per_call=1231282.718 user_s=3.701827 sys_s=0.0 cpu_s_per_gb=0.2873 cores_busy=1.002 callers_cpu_s=3.694062 others_cpu_s=0.007765
+XFER mode=sync size=1073741824 kind=pageable dir=h2d threads=8 iters=3 wall_s=7.369998 gbps=3.4966 us_per_call=2456666.004 user_s=7.386784 sys_s=0.0 cpu_s_per_gb=0.28664 cores_busy=1.002 callers_cpu_s=7.370419 others_cpu_s=0.016365
+XFER mode=sync size=1073741824 kind=pageable dir=d2h threads=1 iters=3 wall_s=0.909633 gbps=3.5412 us_per_call=303211.127 user_s=0.911511 sys_s=0.0 cpu_s_per_gb=0.28297 cores_busy=1.002 callers_cpu_s=0.909542 others_cpu_s=0.001969
+XFER mode=sync size=1073741824 kind=pageable dir=d2h threads=2 iters=3 wall_s=1.822461 gbps=3.535 us_per_call=607487.005 user_s=1.826588 sys_s=0.0 cpu_s_per_gb=0.28352 cores_busy=1.002 callers_cpu_s=1.822434 others_cpu_s=0.004154
+XFER mode=sync size=1073741824 kind=pageable dir=d2h threads=4 iters=3 wall_s=3.642659 gbps=3.5372 us_per_call=1214219.617 user_s=3.650501 sys_s=0.0 cpu_s_per_gb=0.28332 cores_busy=1.002 callers_cpu_s=3.642835 others_cpu_s=0.007666
+XFER mode=sync size=1073741824 kind=pageable dir=d2h threads=8 iters=3 wall_s=7.287891 gbps=3.536 us_per_call=2429297.028 user_s=7.304857 sys_s=0.0 cpu_s_per_gb=0.28347 cores_busy=1.002 callers_cpu_s=7.288229 others_cpu_s=0.016628
+TASK role=main comm=python3.12 user_s=13.34 sys_s=19.61
+TASK role=other comm=cuda-EvtHandlr user_s=0.12 sys_s=1.46
+TASK role=other comm=python3.12 user_s=0.05 sys_s=0.05
+MAPPED /dev/nvidia-uvm 0
+MAPPED /dev/nvidia0 0
+MAPPED /dev/nvidiactl 0
+MAPPED /usr/lib/x86_64-linux-gnu/libcrypto.so.3 6390624
+MAPPED /usr/lib/x86_64-linux-gnu/libcuda.so.620.70.06 100989288
+MAPPED /usr/lib/x86_64-linux-gnu/libnvidia-pkcs11-openssl3.so.620.70.06 14336
+XFER_DONE points=88

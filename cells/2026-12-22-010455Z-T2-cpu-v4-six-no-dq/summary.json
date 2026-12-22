@@ -1,0 +1,14 @@
+{
+ "arm": "T2",
+ "cc": "on",
+ "cell": "20261222T010455Z-T2-cpu-v4-six-no-dq",
+ "guest_cpu_asked": "EPYC-v4,pmu=off,vaes=on,vpclmulqdq=on,avx512f=on,avx512bw=on,avx512vl=on",
+ "issues": "0",
+ "launcher_sha256_16": "85b3c76f224950a7",
+ "measurement": "3f50bbadb7e7bba4d6fa37ada7ef714bae89ec1c26ca4c01e66ed3ec53c27b7b5d6041caf71e12d0b1bbfa31332b8a21",
+ "qemu": "QEMU emulator version 11.0.0 (kata-static-snp-experimental)",
+ "report_host_data_check": "job-disk OK",
+ "report_report_data_check": "nonce OK",
+ "snp": "1",
+ "workloads": "xfer"
+}

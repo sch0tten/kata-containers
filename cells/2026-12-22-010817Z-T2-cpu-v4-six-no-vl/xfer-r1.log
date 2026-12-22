@@ -1,0 +1,41 @@
+KNOBS CUDA_DEVICE_MAX_CONNECTIONS=unset CUDA_DEVICE_MAX_COPY_CONNECTIONS=unset CUDA_SCALE_LAUNCH_QUEUES=unset CUDA_PREFER_SPINLOCKS_ON_HOST=unset
+DEVICES=1 DEVICE=NVIDIA RTX PRO 6000 Blackwell Server Edition CPUS=0-7 NCPU=8 CTX_FLAGS=0x8
+CALL_FLOOR_US=0.213
+EXACT size=64 pageable=OK pinned=OK
+XFER mode=sync size=64 kind=pinned dir=h2d threads=1 iters=15948 wall_s=0.331543 gbps=0.0031 us_per_call=20.789 user_s=0.332804 sys_s=0.0 cpu_s_per_gb=326.06361 cores_busy=1.004 callers_cpu_s=0.33155 others_cpu_s=0.001254
+XFER mode=sync size=64 kind=pinned dir=d2h threads=1 iters=8700 wall_s=0.147371 gbps=0.0038 us_per_call=16.939 user_s=0.147936 sys_s=0.0 cpu_s_per_gb=265.68966 cores_busy=1.004 callers_cpu_s=0.147365 others_cpu_s=0.000571
+XFER mode=sync size=64 kind=pageable dir=h2d threads=1 iters=6375 wall_s=0.091246 gbps=0.0045 us_per_call=14.313 user_s=0.091697 sys_s=0.0 cpu_s_per_gb=224.74755 cores_busy=1.005 callers_cpu_s=0.091251 others_cpu_s=0.000446
+XFER mode=sync size=64 kind=pageable dir=d2h threads=1 iters=6921 wall_s=0.122981 gbps=0.0036 us_per_call=17.769 user_s=0.123414 sys_s=0.0 cpu_s_per_gb=278.62213 cores_busy=1.004 callers_cpu_s=0.122937 others_cpu_s=0.000477
+EXACT size=4096 pageable=OK pinned=OK
+XFER mode=sync size=4096 kind=pinned dir=h2d threads=1 iters=21862 wall_s=0.481792 gbps=0.1859 us_per_call=22.038 user_s=0.482908 sys_s=0.0 cpu_s_per_gb=5.3928 cores_busy=1.002 callers_cpu_s=0.481772 others_cpu_s=0.001136
+XFER mode=sync size=4096 kind=pinned dir=d2h threads=1 iters=12781 wall_s=0.254297 gbps=0.2059 us_per_call=19.897 user_s=0.254908 sys_s=0.0 cpu_s_per_gb=4.86921 cores_busy=1.002 callers_cpu_s=0.254302 others_cpu_s=0.000606
+XFER mode=sync size=4096 kind=pageable dir=h2d threads=1 iters=18882 wall_s=0.302719 gbps=0.2555 us_per_call=16.032 user_s=0.303484 sys_s=0.0 cpu_s_per_gb=3.92399 cores_busy=1.003 callers_cpu_s=0.302647 others_cpu_s=0.000837
+XFER mode=sync size=4096 kind=pageable dir=d2h threads=1 iters=13189 wall_s=0.263816 gbps=0.2048 us_per_call=20.003 user_s=0.264383 sys_s=0.0 cpu_s_per_gb=4.89397 cores_busy=1.002 callers_cpu_s=0.263804 others_cpu_s=0.000579
+EXACT size=65536 pageable=OK pinned=OK
+XFER mode=sync size=65536 kind=pinned dir=h2d threads=1 iters=13267 wall_s=0.546183 gbps=1.5919 us_per_call=41.169 user_s=0.547285 sys_s=0.0 cpu_s_per_gb=0.62945 cores_busy=1.002 callers_cpu_s=0.546173 others_cpu_s=0.001112
+XFER mode=sync size=65536 kind=pinned dir=d2h threads=1 iters=10844 wall_s=0.415421 gbps=1.7107 us_per_call=38.309 user_s=0.416329 sys_s=0.0 cpu_s_per_gb=0.58582 cores_busy=1.002 callers_cpu_s=0.415396 others_cpu_s=0.000933
+XFER mode=sync size=65536 kind=pageable dir=h2d threads=1 iters=11014 wall_s=0.454487 gbps=1.5882 us_per_call=41.265 user_s=0.455458 sys_s=0.0 cpu_s_per_gb=0.63099 cores_busy=1.002 callers_cpu_s=0.454472 others_cpu_s=0.000986
+XFER mode=sync size=65536 kind=pageable dir=d2h threads=1 iters=7526 wall_s=0.284971 gbps=1.7308 us_per_call=37.865 user_s=0.285696 sys_s=0.0 cpu_s_per_gb=0.57924 cores_busy=1.003 callers_cpu_s=0.284908 others_cpu_s=0.000788
+EXACT size=1048576 pageable=OK pinned=OK
+XFER mode=sync size=1048576 kind=pinned dir=h2d threads=1 iters=2597 wall_s=0.901293 gbps=3.0214 us_per_call=347.051 user_s=0.902988 sys_s=0.0 cpu_s_per_gb=0.3316 cores_busy=1.002 callers_cpu_s=0.901283 others_cpu_s=0.001705
+XFER mode=sync size=1048576 kind=pinned dir=d2h threads=1 iters=2459 wall_s=0.802856 gbps=3.2116 us_per_call=326.497 user_s=0.804278 sys_s=0.0 cpu_s_per_gb=0.31192 cores_busy=1.002 callers_cpu_s=0.802804 others_cpu_s=0.001474
+XFER mode=sync size=1048576 kind=pageable dir=h2d threads=1 iters=2531 wall_s=0.867194 gbps=3.0604 us_per_call=342.629 user_s=0.868854 sys_s=0.0 cpu_s_per_gb=0.32738 cores_busy=1.002 callers_cpu_s=0.867125 others_cpu_s=0.001729
+XFER mode=sync size=1048576 kind=pageable dir=d2h threads=1 iters=2593 wall_s=0.845784 gbps=3.2147 us_per_call=326.18 user_s=0.847268 sys_s=0.0 cpu_s_per_gb=0.31162 cores_busy=1.002 callers_cpu_s=0.845724 others_cpu_s=0.001544
+EXACT size=16777216 pageable=OK pinned=OK
+XFER mode=sync size=16777216 kind=pinned dir=h2d threads=1 iters=200 wall_s=0.964834 gbps=3.4777 us_per_call=4824.169 user_s=0.966282 sys_s=0.000837 cpu_s_per_gb=0.28822 cores_busy=1.002 callers_cpu_s=0.964793 others_cpu_s=0.002326
+XFER mode=sync size=16777216 kind=pinned dir=d2h threads=1 iters=64 wall_s=0.305517 gbps=3.5145 us_per_call=4773.698 user_s=0.305785 sys_s=0.000418 cpu_s_per_gb=0.28517 cores_busy=1.002 callers_cpu_s=0.305505 others_cpu_s=0.000698
+XFER mode=sync size=16777216 kind=pageable dir=h2d threads=1 iters=200 wall_s=0.960596 gbps=3.4931 us_per_call=4802.981 user_s=0.962304 sys_s=0.0 cpu_s_per_gb=0.28679 cores_busy=1.002 callers_cpu_s=0.960514 others_cpu_s=0.00179
+XFER mode=sync size=16777216 kind=pageable dir=d2h threads=1 iters=205 wall_s=0.979645 gbps=3.5108 us_per_call=4778.756 user_s=0.981469 sys_s=0.0 cpu_s_per_gb=0.28537 cores_busy=1.002 callers_cpu_s=0.979559 others_cpu_s=0.00191
+EXACT size=268435456 pageable=OK pinned=OK
+XFER mode=sync size=268435456 kind=pinned dir=h2d threads=1 iters=13 wall_s=0.989996 gbps=3.5249 us_per_call=76153.527 user_s=0.991102 sys_s=0.001214 cpu_s_per_gb=0.28436 cores_busy=1.002 callers_cpu_s=0.989931 others_cpu_s=0.002385
+XFER mode=sync size=268435456 kind=pinned dir=d2h threads=1 iters=13 wall_s=0.986405 gbps=3.5378 us_per_call=75877.337 user_s=0.988197 sys_s=0.000435 cpu_s_per_gb=0.2833 cores_busy=1.002 callers_cpu_s=0.986298 others_cpu_s=0.002334
+XFER mode=sync size=268435456 kind=pageable dir=h2d threads=1 iters=13 wall_s=0.989642 gbps=3.5262 us_per_call=76126.321 user_s=0.990947 sys_s=0.001005 cpu_s_per_gb=0.28425 cores_busy=1.002 callers_cpu_s=0.989554 others_cpu_s=0.002398
+XFER mode=sync size=268435456 kind=pageable dir=d2h threads=1 iters=13 wall_s=0.98611 gbps=3.5388 us_per_call=75854.597 user_s=0.988296 sys_s=0.0 cpu_s_per_gb=0.28321 cores_busy=1.002 callers_cpu_s=0.985986 others_cpu_s=0.00231
+TASK role=main comm=python3.12 user_s=1.22 sys_s=1.62
+MAPPED /dev/nvidia-uvm 0
+MAPPED /dev/nvidia0 0
+MAPPED /dev/nvidiactl 0
+MAPPED /usr/lib/x86_64-linux-gnu/libcrypto.so.3 6390624
+MAPPED /usr/lib/x86_64-linux-gnu/libcuda.so.620.70.06 100989288
+MAPPED /usr/lib/x86_64-linux-gnu/libnvidia-pkcs11-openssl3.so.620.70.06 14336
+XFER_DONE points=24

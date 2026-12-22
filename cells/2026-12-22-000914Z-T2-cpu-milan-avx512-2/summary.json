@@ -1,0 +1,14 @@
+{
+ "arm": "T2",
+ "cc": "on",
+ "cell": "20261222T000914Z-T2-cpu-milan-avx512-2",
+ "guest_cpu_asked": "EPYC-Milan-v2,pmu=off,vaes=on,vpclmulqdq=on,avx512f=on,avx512dq=on,avx512ifma=on,avx512cd=on,avx512bw=on,avx512vl=on,avx512vbmi=on,avx512vbmi2=on,avx512vnni=on,avx512bitalg=on,avx512-vpopcntdq=on,avx512-bf16=on",
+ "issues": "0",
+ "launcher_sha256_16": "85b3c76f224950a7",
+ "measurement": "11d2bec023eb89c56b144298f921f2eac8f249c4d9440a33ab0bb20ceb87ed82d88b9691c6af84034e0325529eaf865a",
+ "qemu": "QEMU emulator version 11.0.0 (kata-static-snp-experimental)",
+ "report_host_data_check": "job-disk OK",
+ "report_report_data_check": "nonce OK",
+ "snp": "1",
+ "workloads": "xfer"
+}

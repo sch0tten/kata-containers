@@ -1,0 +1,26 @@
+{
+ "what": "extract of one pod run under the Kata shim; rates computed here as bytes of one copy / mean wall time",
+ "kata": "4.2.0 (kata-deploy image), Go runtime shim, QEMU EPYC-v4, SEV-SNP, GPU in confidential mode",
+ "started_at": "2026-12-22T02:50:09Z",
+ "ended_at": "2026-12-22T02:52:51Z",
+ "status": "OK",
+ "issues": 0,
+ "cpu_features": "vaes=on,vpclmulqdq=on,pmu=on,avx512f=on,avx512dq=on,avx512bw=on,avx512vl=on",
+ "cpu_features_source": "pod annotation, read back from the live pod",
+ "guest_cpu_flags_count": 83,
+ "snp_measurement": "6c7bc311b706e57f9937c911b058c619ca42bc94f55618d328155b2e34774e95db075df064b0eda64a18618568f9ce4c",
+ "snp_host_data": "ddef057d3a78e0e221ec9c2b4e5c3dec10b12104219af644c8c54d2c687478f5",
+ "copies_mib": 256,
+ "host_to_gpu": {
+  "copies": 10,
+  "bytes_each": 268435456,
+  "mean_wall_us": 38855.7655,
+  "GB_per_s": 6.9085
+ },
+ "gpu_to_host": {
+  "copies": 10,
+  "bytes_each": 268435456,
+  "mean_wall_us": 33899.5494,
+  "GB_per_s": 7.9186
+ }
+}
